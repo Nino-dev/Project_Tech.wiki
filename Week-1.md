@@ -15,8 +15,19 @@ Mijn concept is een matching-app die designers/developers projecten voorschotelt
 
 **5 Job Stories**
 
+* Wanneer ik de matching-app gebruik, wil ik projecten aanbevolen krijgen waar ik in gespecialiseerd ben, zodat ik zeker weet dat ik een project kan realiseren.
+
+* Wanneer ik de matching-app gebruik, wil ik projecten aanbevolen krijgen waar ik niet in gespecialiseerd ben, zodat ik een uitdaging kan aangaan.
+
+* Wanneer ik de matching-app gebruik, wil ik het salaris wat ik voor het project ontvang duidelijk zien, zodat ik weet waar ik aan begin en hoeveel er tegenover staat.
+
+* Wanneer ik de matching-app gebruik, wil ik contact kunnen opnemen met de particulier of het bedrijf die een project aanbiedt, zodat ik om nadere uitleg kan vragen mocht dit nodig zijn. 
+
+* Wanneer ik de matching-app gebruik, wil ik kunnen filteren op kwaliteiten (expert in JS, PHP etc.), zodat ik een specifiek project kan vinden waar ik geschikt voor ben. 
 
 **Gekozen job story**
+
+* Wanneer ik de matching-app gebruik, wil ik projecten aanbevolen krijgen waar ik in gespecialiseerd ben, zodat ik zeker weet dat ik een project kan realiseren.
 
 **Requirement list**
 
