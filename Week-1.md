@@ -9,6 +9,10 @@ Naar aanleiding van de eerste opdracht heb ik een repository aangemaakt met een 
 
 Wat betreft de terminal had ik hier ook al ervaring mee door mijn voorgaande stages. Tijdens deze stages moest ik vrijwel alles vanuit de terminal regelen: navigeren door folders, folders aanmaken, files aanmaken, packages installeren, werken met Git etc. De tutorial was dan ook voor mij niet perse nodig maar een opfrisser kan nooit kwaad.
 
+Zo heb ik ook een aantal commands ontdekt die ik of vergeten was of nog nooit eerder had gebruikt. Deze commands zijn o.a. copy en append en het verschil tussen een stukje tekst echoen in een file het appenden van een stukje tekst in een file. Het verschil tussen > en >> is dus dat > de content in de file overwrite en >> content toevoegt aan een file.
+
+Bron: https://unix.stackexchange.com/questions/64374/difference-between-and-operators#:~:text=To%20append%20text%20to%20a,you%20are%20escaping%20the%20second%20%3E%20.
+
 ### Concept
 
 Mijn concept is een matching-app die designers/developers projecten voorschotelt die voldoen aan hun kwaliteiten en expertise. 
