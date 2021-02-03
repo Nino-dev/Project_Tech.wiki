@@ -31,4 +31,9 @@ Mijn concept is een matching-app die designers/developers projecten voorschotelt
 
 **Requirement list**
 
+1. Projecten aangeboden door particulieren of bedrijven.
+2. Specialisaties die vooraf zijn vastgelegd bij de gebruiker (designer/developer).
+3. Specialisaties die door de opdrachtgevers aangegeven kunnen worden m.b.t. het project.
+4. Systeem die de specialisaties controleert vanaf beide kanten en hier een match van maakt.
+
 **Wireframe**
