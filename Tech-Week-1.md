@@ -41,4 +41,4 @@ Mijn concept is een matching-app die designers/developers projecten voorschotelt
 4. Systeem die de specialisaties controleert vanaf beide kanten en hier een match van maakt.
 
 **Wireframe**
-![](https://github.com/Nino-dev/Project_Tech/blob/main/week1-wireframe.png)
+![](https://github.com/Nino-dev/Project_Tech/blob/main/wiki_img/week1-wireframe.png)
