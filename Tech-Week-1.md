@@ -15,6 +15,8 @@ Bron: https://unix.stackexchange.com/questions/64374/difference-between-and-oper
 
 ### Concept
 
+## 1e iteratie concept
+
 Mijn concept is een matching-app die designers/developers projecten voorschotelt die voldoen aan hun kwaliteiten en expertise. 
 
 **5 Job Stories**
@@ -42,3 +44,16 @@ Mijn concept is een matching-app die designers/developers projecten voorschotelt
 
 **Wireframe**
 ![](https://github.com/Nino-dev/Project_Tech/blob/main/wiki_img/week1-wireframe.png)
+
+## 2e iteratie concept (AANPASSING)
+
+Ik heb het concept aangepast naar een matching-app die sneaker liefhebbers helpt met het vinden van sneakers om met elkaar te ruilen. 
+
+**Bijbehorende job story**
+
+* Wanneer ik de matching-app gebruik wil ik mijn voorkeur kunnen opgeven zodat ik schoenen te zien krijg die mij aanspreken. 
+
+**Requirement list**
+
+1. Merken waar de gebruiker uit kan kiezen. 
+2. Een formulier waarmee deze data opgeslagen kan worden. 
