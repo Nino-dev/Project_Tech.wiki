@@ -86,4 +86,11 @@ function grandfather() {
 }
 ```
 
+## Bronnen
+
+Ahmed, H. (2019, 8 juli). Understanding Scope in JavaScript. Scotch. [https://scotch.io/tutorials/understanding-scope-in-javascript#toc-lexical-scope](https://scotch.io/tutorials/understanding-scope-in-javascript#toc-lexical-scope)
+
+W3Schools. (z.d.). JavaScript Scope. Geraadpleegd op 4 maart 2021, van [https://www.w3schools.com/js/js_scope.asp](https://www.w3schools.com/js/js_scope.asp)
+
+
 
