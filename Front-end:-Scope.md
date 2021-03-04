@@ -5,7 +5,7 @@ Binnen JavaScript zijn er 2 soorten scope:
 * Local scope
 * Global scope
 
-Daarnaast creërt iedere functie een nieuwe scope (een blokje waarin bijv. variables accessible zijn).
+Daarnaast creeërt iedere functie een nieuwe scope (een blokje waarin bijv. variables accessible zijn).
 Scope bepaalt de toegankelijkheid (zichtbaarheid) van deze variables. 
 
 ## Local Scope 
@@ -24,7 +24,12 @@ function myFunction() {
 }
 ```
 
+Omdat lokale variables alleen binnen hun eigen functies worden herkend, kunnen variabelen met dezelfde naam in verschillende functies worden gebruikt.
+
 ## Global Scope
+
+
+
 
 
 
