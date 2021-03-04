@@ -64,8 +64,26 @@ function myFunction() {
 }
 ```
 
+## Lexical Scope
 
+Lexical Scope betekent dat in een geneste groep van functies, de binnenste functies toegang hebben tot de variables van de parent functies. 
 
+**Voorbeeld in JS:**
 
+```
+function grandfather() {
+    var name = 'Hammad';
+    // likes is not accessible here
+    function parent() {
+        // name is accessible here
+        // likes is not accessible here
+        function child() {
+            // Innermost level of the scope chain
+            // name is also accessible here
+            var likes = 'Coding';
+        }
+    }
+}
+```
 
 
