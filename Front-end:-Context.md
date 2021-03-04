@@ -2,9 +2,12 @@
 
 ## this
 
-Context is de value van het keyword "this", wat een verwijzing is naar het object die overkoepelend is binnen een stukje code/functie. 
+Context is de value van het keyword "this", wat een verwijzing is naar het object die "heerst" binnen een stukje code/functie. 
 
 Het window object is bijvoorbeeld een global object binnen de browser. Zodra je simpelweg een console log doet met daarin this is het resultaat wat je terug krijgt dan ook het window object. 
 
+## Strict mode
 
+Een eigenschap van een execution context die, in non–strict mode, altijd een verwijzing naar een object is en in strikte modus een willekeurige waarde kan zijn.
 
+A property of an execution context (global, function or eval) that, in non–strict mode, is always a reference to an object and in strict mode can be any value.
