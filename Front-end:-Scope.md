@@ -26,9 +26,43 @@ function myFunction() {
 
 Omdat lokale variables alleen binnen hun eigen functies worden herkend, kunnen variabelen met dezelfde naam in verschillende functies worden gebruikt.
 
+In JavaScript zijn objecten en functies ook variables.
+
+Scope bepaalt de toegankelijkheid van variables, objecten en functies vanuit verschillende delen van de code.
+
 ## Global Scope
 
+Een variable die buiten een functie wordt gedeclareerd wordt een global.
 
+Een global variable heeft een globaal bereik: alle scripts en functies op een webpagina hebben er toegang toe. 
+
+**Voorbeeld in JS:**
+
+```
+var carName = "Volvo";
+
+// code here can use carName
+
+function myFunction() {
+
+  // code here can also use carName
+
+}
+```
+
+Wanneer je een value assigned aan een variable binnen een functie die niet is gedeclareerd, wordt het automatisch een global variable.
+
+**Voorbeeld in JS:**
+
+```
+myFunction();
+
+// code here can use carName
+
+function myFunction() {
+  carName = "Volvo";
+}
+```
 
 
 
