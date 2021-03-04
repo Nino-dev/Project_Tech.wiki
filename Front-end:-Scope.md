@@ -5,7 +5,7 @@ Binnen JavaScript zijn er 2 soorten scope:
 * Local scope
 * Global scope
 
-Daarnaast creeërt iedere functie een nieuwe scope (een blokje waarin bijv. variables accessible zijn).
+Daarnaast creërt iedere functie een nieuwe scope (een blokje waarin bijv. variables accessible zijn).
 Scope bepaalt de toegankelijkheid (zichtbaarheid) van deze variables. 
 
 ## Local Scope 
@@ -86,11 +86,17 @@ function grandfather() {
 }
 ```
 
+## var, const en let
+
+Code blocks zoals bijvoorbeeld een if statement creëren een block scope. Variables zoals const en let zijn toegankelijk binnen deze block scope. Bij var is dit niet het geval: zowel binnen als buiten het blok toegankelijk. 
+
+Een code block realiseert geen scope voor var variables, een function body doet dit wel.
+
 ## Bronnen
 
 Ahmed, H. (2019, 8 juli). Understanding Scope in JavaScript. Scotch. [https://scotch.io/tutorials/understanding-scope-in-javascript#toc-lexical-scope](https://scotch.io/tutorials/understanding-scope-in-javascript#toc-lexical-scope)
 
 W3Schools. (z.d.). JavaScript Scope. Geraadpleegd op 4 maart 2021, van [https://www.w3schools.com/js/js_scope.asp](https://www.w3schools.com/js/js_scope.asp)
 
-
+Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. [https://dmitripavlutin.com/javascript-scope/#21-var-is-not-block-scoped](https://dmitripavlutin.com/javascript-scope/#21-var-is-not-block-scoped)
 
