@@ -8,6 +8,10 @@ Het window object is bijvoorbeeld een global object binnen de browser. Zodra je 
 
 ## Strict mode
 
+Het doel van "use strict" is om aan te geven dat de code in "strict mode" moet worden uitgevoerd.
+
+In strict mode kun je bijvoorbeeld geen undeclared variabelen gebruiken.
+
 Een eigenschap van een execution context die, in non–strict mode, altijd een verwijzing naar een object is en in strikte modus een willekeurige waarde kan zijn.
 
 A property of an execution context (global, function or eval) that, in non–strict mode, is always a reference to an object and in strict mode can be any value.
