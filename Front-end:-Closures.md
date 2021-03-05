@@ -1,84 +1,71 @@
 # Front-end: Closures
 
 JavaScript variables kunnen tot het local of global scope behoren. Global variables kunnen local (private) gemaakt worden met closures.
+Een closure is een functie in JavaScript waarbij een binnenste functie toegang heeft tot de variables van de buitenste (parent) functie.
 
+Een closure heeft 3 scope chains:
+* toegang tot zijn eigen scope - variables gedefinieerd tussen de curly braces
+* toegang tot de variables van de buitenste functie (lexical scope)
+* toegang tot de global variables 
 
-## this
+## Lexical scope & closures
 
-Binnen JavaScript wordt "this" gebruikt als een shortcut/verwijzing naar een object. 
+De lexical scope zorgt voor toegankelijkheid tot de variables van de outer scope van de parent functie.
 
 **Voorbeeld in JS:**
 
 ```
-var person = {
-  firstName: "John",
-  lastName : "Doe",
-  id       : 5566,
-  fullName : function() {
-    return this.firstName + " " + this.lastName;
+function outerFunc() {
+  let outerVar = 'I am outside!';
+
+  function innerFunc() {
+    console.log(outerVar); // => logs "I am outside!"
   }
-};
+
+  innerFunc();
+}
+
+outerFunc();
 ```
 
-Het window object is bijvoorbeeld een global object binnen de browser. Zodra je simpelweg een console log doet met daarin this is het resultaat wat je terug krijgt dan ook het window object. 
+Binnen de innerFunc() scope, wordt de variable outerVar benaderd vanuit de lexical scope. 
 
-In Node.js is het global object bijv. **global** of the **module.exports**.
+Het aanroepen van innerFunc() gebeurt binnen zijn lexical scope (de scope van outerFunc()).
 
-* In a method, this refers to the owner object: this refereert hier onder naar het object person. 
+In onderstaand voorbeeld wordt innerFunc() aangeroepen buiten zijn lexicale scope (buiten outerFunc()). 
+
+**Voorbeeld in JS:**
+
 ```
-var person = {
-  firstName: "John",
-  lastName : "Doe",
-  id     : 5566,
-  fullName : function() {
-    return this.firstName + " " + this.lastName;
+function outerFunc() {
+  let outerVar = 'I am outside!';
+
+  function innerFunc() {
+    console.log(outerVar); // => logs "I am outside!"
   }
-};
-```
 
-* Alone, this refers to the global object: oftewel naar het window object.
-```
-var x = this;
-```
-
-* In a function, this refers to the global object: dit is zo by default binnen een functie in JS.
-```
-function myFunction() {
-  return this;
+  return innerFunc;
 }
+
+const myInnerFunc = outerFunc();
+myInnerFunc();
 ```
 
-* In a function, in strict mode, this is undefined. JavaScript strict mode does not allow default binding.
-```
-"use strict";
-function myFunction() {
-  return this;
-}
-```
+innerFunc() wordt nu uitgevoerd buiten zijn lexical scope. Dit is wat belangrijk is:
+innerFunc() heeft nog steeds toegang tot outerVar vanuit zijn lexical scope, ondanks dat hij executed is buiten zijn lexical scope.
 
-* In an event, this refers to the HTML element that received the event.
-```
-<button onclick="this.style.display='none'">
-  Click to Remove Me!
-</button>
-```
+In andere woorden closes innerFunc() closes over (oftewel onthoudt) de variable outerVar vanuit zijn lexical scope.
 
-* Methods like call(), and apply() can refer this to any object.
+## Conclusie 
 
-## Verschil scope/context
+Een closure is een functie die toegang heeft tot zijn lexical scope, zelfs als hij buiten zijn lexical scope wordt uitgevoerd.
 
-Scope verwijst naar de zichtbaarheid/toegankelijkheid van variables en context verwijst naar de waarde van this binnen de scope.
+Eenvoudiger gezegd, de closure is een functie die de variables onthoudt van de plaats waar hij gedefinieerd is, ongeacht waar hij later wordt uitgevoerd.
 
-## Nieuwe instantie
-
-Wanneer een functie wordt aangeroepen met het keyword **new** is het een constructor functie die een nieuwe instantie returned. 
-In dit geval refereert de waarde van this naar de nieuwe instantie. 
+Een vuistregel om een closure te identificeren: als je in een functie een vreemde variable ziet (niet gedefinieerd in de functie), dan is die functie hoogstwaarschijnlijk een closure omdat de vreemde variabele wordt vastgelegd.
 
 ## Bronnen
 
-W3Schools. (z.d.-b). JavaScript this. Geraadpleegd op 4 maart 2021, van [https://www.w3schools.com/js/js_this.asp](https://www.w3schools.com/js/js_this.asp)
+Pavlutin, D. (2020b, augustus 20). A Simple Explanation of JavaScript Closures. Dmitri Pavlutin Blog. [https://dmitripavlutin.com/simple-explanation-of-javascript-closures/](https://dmitripavlutin.com/simple-explanation-of-javascript-closures/)
 
-Ahmed, H. (2019b, juli 8). Understanding Scope in JavaScript. Scotch. [https://scotch.io/tutorials/understanding-scope-in-javascript#toc-context](https://scotch.io/tutorials/understanding-scope-in-javascript#toc-context)
-
-Witkowski, M. (2020, 16 januari). The many faces of `this` in javascript - Pragmatists. Medium. [https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e](https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e)
- 
+W3Schools. (z.d.-a). JavaScript Function Closures. Geraadpleegd op 5 maart 2021, van [https://www.w3schools.com/js/js_function_closures.asp](https://www.w3schools.com/js/js_function_closures.asp)
