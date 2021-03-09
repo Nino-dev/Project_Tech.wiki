@@ -71,6 +71,26 @@ module.exports = preferences;
 
 ## POST 
 
+Door een POST method te koppelen aan mijn HTML form kan ik middels de post method binnen mijn server.js data versturen naar de database.
 
+```js
+app.post('/add', async (req, res) => {
+  try {
+    const username = req.body.username
+    const brands = req.body.brands
+    const preference = new preferences({
+      username: username,
+      brands: brands
+    });
+    await preference.save()
+    .then(() => {res.redirect('success');
+  });
+    } catch(err) {
+        console.log(err);
+        res.status(500).send();
+    }
+  });
+```
+Nadat de data is opgeslagen in de database wordt er een redirect gedaan naar de **/success** pagina waar alle voorkeuren te zien zijn die de gebruiker heeft opgeslagen. 
 
 
