@@ -93,4 +93,4 @@ app.post('/add', async (req, res) => {
 ```
 Nadat de data is opgeslagen in de database wordt er een redirect gedaan naar de **/success** pagina waar alle voorkeuren te zien zijn die de gebruiker heeft opgeslagen. 
 
-
+# NOG NIET AF DOCS MOET GEUPDATE WORDEN
