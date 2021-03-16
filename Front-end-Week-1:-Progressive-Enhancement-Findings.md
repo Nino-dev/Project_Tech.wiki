@@ -22,6 +22,20 @@ Voor Project Tech houdt dit in dat de front-end feature met alleen HTML al moet 
 * Toegankelijk voor iedere gebruiker
 * SEO geoptimaliseerd door sterke content first fundering
 
+### Toepassing op eigen feature
+
+**HTML laag**
+
+![](https://github.com/Nino-dev/Project_Tech/blob/main/wiki_img/htmlschets.png)
+
+**HTML + CSS laag**
+
+![](https://github.com/Nino-dev/Project_Tech/blob/main/wiki_img/cssschets.png)
+
+**HTML + CSS + JS laag**
+
+![](https://github.com/Nino-dev/Project_Tech/blob/main/wiki_img/jsschets.png)
+
 ### Bronnen
 
 Wikipedia contributors. (2021, February 10; last edited). Progressive enhancement. Wikipedia. [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
